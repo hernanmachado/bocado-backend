@@ -12,12 +12,12 @@ app.use(express.json());
 
 // Platos del menú
 const dishes = [
-  { id: 1, name: "Tacos al Pastor", description: "Tacos de cerdo con piña, cebolla y cilantro", price: 12.99, category: "Entradas", imageUrl: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400", stock: 50 },
-  { id: 2, name: "Pizza Margarita", description: "Pizza con tomate, mozzarella y albahaca", price: 18.99, category: "Platos Principales", imageUrl: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400", stock: 30 },
-  { id: 3, name: "Pastel de Chocolate", description: "Pastel de chocolate con ganache", price: 7.99, category: "Postres", imageUrl: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400", stock: 20 },
-  { id: 4, name: "Ceviche", description: "Pescado fresco con limón y cilantro", price: 15.99, category: "Entradas", imageUrl: "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=400", stock: 25 },
-  { id: 5, name: "Hamburguesa Clásica", description: "Con queso, lechuga y tomate", price: 14.99, category: "Platos Principales", imageUrl: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400", stock: 40 },
-  { id: 6, name: "Flan Casero", description: "Con dulce de leche", price: 5.99, category: "Postres", imageUrl: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400", stock: 15 }
+  { id: 1, name: "Tacos al Pastor", description: "Tacos de cerdo con piña, cebolla y cilantro", price: 12.99, category: "Entradas", imageUrl: "https://picsum.photos/seed/tacos/400/400", stock: 50 },
+  { id: 2, name: "Pizza Margarita", description: "Pizza con tomate, mozzarella y albahaca", price: 18.99, category: "Platos Principales", imageUrl: "https://picsum.photos/seed/pizza/400/400", stock: 30 },
+  { id: 3, name: "Pastel de Chocolate", description: "Pastel de chocolate con ganache", price: 7.99, category: "Postres", imageUrl: "https://picsum.photos/seed/chocolate/400/400", stock: 20 },
+  { id: 4, name: "Ceviche", description: "Pescado fresco con limón y cilantro", price: 15.99, category: "Entradas", imageUrl: "https://picsum.photos/seed/ceviche/400/400", stock: 25 },
+  { id: 5, name: "Hamburguesa Clásica", description: "Con queso, lechuga y tomate", price: 14.99, category: "Platos Principales", imageUrl: "https://picsum.photos/seed/burger/400/400", stock: 40 },
+  { id: 6, name: "Flan Casero", description: "Con dulce de leche", price: 5.99, category: "Postres", imageUrl: "https://picsum.photos/seed/flan/400/400", stock: 15 }
 ];
 
 // Pedidos (se irán agregando)
